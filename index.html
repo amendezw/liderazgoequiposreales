@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liderazgo en Equipos Reales · Programa ejecutivo de 20 horas</title>
+<meta name="description" content="Confianza, conflicto y resultados en equipos híbridos, multigeneracionales y atravesados por la IA. Lencioni y Maxwell aplicados a tu equipo. Programa ejecutivo de 20 horas.">
+<meta property="og:title" content="Liderazgo en Equipos Reales · Programa ejecutivo de 20 horas">
+<meta property="og:description" content="El cargo te lo dieron. El liderazgo se gana persona por persona.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#161233">
+<link rel="preload" href="fonts/sg-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/nr-400.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Space Grotesk';src:url('fonts/sg-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Space Grotesk';src:url('fonts/sg-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Space Grotesk';src:url('fonts/sg-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Newsreader';src:url('fonts/nr-300.woff2') format('woff2');font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:'Newsreader';src:url('fonts/nr-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Newsreader';src:url('fonts/nr-400i.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'JetBrains Mono';src:url('fonts/jb-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'JetBrains Mono';src:url('fonts/jb-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+
+:root{
+  --ink:#12151A; --paper:#F7F5F2; --paper2:#EFEBE5; --rule:#D8D2C9;
+  --muted:#6E6A63; --muted2:#96918A; --body:#2E3138; --white:#fff;
+  --ac:#4A3FA8; --ac-l:#EDE9FC; --dk:#161233;
+  --ac2:#18C7BC; --ac2-d:#0E8F88;
+  --max:880px;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:'Newsreader',Georgia,serif;
+  font-size:17px;line-height:1.72;color:var(--body);background:var(--paper);
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 32px}
+
+.eye{
+  font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10.5px;font-weight:500;
+  letter-spacing:.17em;text-transform:uppercase;color:var(--ac);margin-bottom:13px;
+}
+.eye.pale{color:rgba(255,255,255,.52)}
+.eye.pale::before{
+  content:'';display:inline-block;width:6px;height:6px;margin-right:10px;
+  vertical-align:1px;background:var(--ac2);box-shadow:0 0 10px rgba(24,199,188,.9);
+}
+
+/* ═══ HEADER ═══ */
+header{position:relative;background:var(--dk);color:#fff;padding:62px 0 0;overflow:hidden}
+header::before{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background-image:
+    linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:34px 34px;
+  -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.85),transparent 82%);
+  mask-image:linear-gradient(180deg,rgba(0,0,0,.85),transparent 82%);
+}
+header::after{
+  content:'';position:absolute;top:-220px;right:-140px;width:520px;height:520px;
+  border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,rgba(108,90,255,.34),rgba(24,199,188,.10) 48%,transparent 70%);
+}
+header .wrap{position:relative;z-index:1}
+.hzline{height:3px;background:linear-gradient(90deg,#2FA6D9 0%,#6C5AFF 42%,var(--ac2) 76%,rgba(24,199,188,0) 100%)}
+.tagline{font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(14.5px,2.2vw,17px);letter-spacing:-.012em;color:var(--ac2);margin:-6px 0 16px}
+h1{
+  font-family:'Space Grotesk',system-ui,sans-serif;
+  font-size:clamp(33px,6.4vw,48px);font-weight:700;
+  letter-spacing:-.036em;line-height:1.02;color:#fff;margin-bottom:14px;
+}
+.sub{
+  font-weight:300;font-size:clamp(15.5px,2.5vw,18.5px);line-height:1.5;
+  color:rgba(255,255,255,.68);max-width:30em;
+}
+.specs{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  margin-top:36px;border-top:1px solid rgba(255,255,255,.15);
+}
+.spec{padding:17px 18px 24px 0;position:relative}
+.spec::before{content:'';position:absolute;top:-1px;left:0;width:20px;height:2px;background:linear-gradient(90deg,var(--ac2),rgba(24,199,188,0))}
+.spec-l{
+  font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.13em;
+  text-transform:uppercase;color:rgba(255,255,255,.44);display:block;margin-bottom:5px;
+}
+.spec-v{
+  font-family:'Space Grotesk',sans-serif;font-size:15px;font-weight:500;
+  color:rgba(255,255,255,.95);letter-spacing:-.01em;
+}
+
+/* ═══ SECTIONS ═══ */
+main{padding:54px 0 0}
+section{margin-bottom:54px}
+h2{
+  font-family:'Space Grotesk',sans-serif;font-size:clamp(21px,3.7vw,27px);
+  font-weight:500;letter-spacing:-.03em;line-height:1.18;
+  color:var(--ink);margin-bottom:16px;
+}
+h2.hook{font-size:clamp(24px,4.6vw,34px);font-weight:700;letter-spacing:-.036em;line-height:1.08;margin-bottom:22px}
+p{margin-bottom:15px}
+p:last-child{margin-bottom:0}
+.lead{font-size:clamp(17.5px,2.3vw,19.5px);line-height:1.66}
+.punch{
+  font-family:'Space Grotesk',sans-serif;font-weight:500;
+  font-size:clamp(17px,2.4vw,20px);letter-spacing:-.022em;
+  line-height:1.4;color:var(--ink);margin:22px 0 0;
+}
+.sub-h{
+  font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:16px;
+  letter-spacing:-.015em;color:var(--ink);margin:26px 0 10px;
+}
+
+/* ═══ QUOTE ═══ */
+.quote{
+  position:relative;
+  border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);
+  padding:34px 0 30px;margin:0;
+  background:linear-gradient(100deg,rgba(74,63,168,.05),rgba(24,199,188,.04) 42%,transparent 72%);
+}
+.quote::before{
+  content:'◇';position:absolute;top:0;left:-1px;transform:translateY(-52%);
+  font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--ac);
+  background:var(--paper);padding:0 10px 0 0;line-height:1;
+}
+.quote blockquote{
+  font-size:clamp(19px,3vw,25px);line-height:1.42;color:var(--ink);
+  font-style:italic;font-weight:300;letter-spacing:-.01em;margin-bottom:16px;
+}
+.quote cite{
+  font-family:'JetBrains Mono',monospace;font-style:normal;
+  font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted2);
+}
+
+/* ═══ CHALLENGE ═══ */
+.chal{
+  position:relative;padding:4px 0 4px 26px;border-left:3px solid var(--ac);
+  border-image:linear-gradient(180deg,var(--ac),var(--ac2)) 1;
+}
+.chal h2{
+  font-family:'Space Grotesk',sans-serif;font-size:clamp(22px,4vw,30px);
+  font-weight:700;letter-spacing:-.034em;line-height:1.12;margin-bottom:16px;
+}
+.chal p{font-size:clamp(16.5px,2.2vw,18px);line-height:1.64}
+
+/* ═══ SITUACIONES ═══ */
+.sits{list-style:none;margin:6px 0 0}
+.sits li{position:relative;padding-left:30px;margin-bottom:17px;font-size:16.5px;line-height:1.6}
+.sits li:last-child{margin-bottom:0}
+.sits li::before{
+  content:'→';position:absolute;left:0;top:0;
+  font-family:'JetBrains Mono',monospace;font-size:14px;color:var(--ac);line-height:1.75;
+}
+
+/* ═══ ROLES ═══ */
+.roles{display:flex;flex-wrap:wrap;gap:7px;margin-top:4px}
+.role{
+  font-family:'JetBrains Mono',monospace;font-size:11.5px;
+  background:var(--white);border:1px solid var(--rule);
+  padding:6px 12px;color:var(--body);border-radius:2px;
+}
+
+/* ═══ NECESITAS ═══ */
+.needs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.need{padding:18px 20px;border-radius:2px}
+.need-no{background:var(--paper2);border:1px solid var(--rule)}
+.need-si{background:var(--ac-l);border:1px solid #D9D1F5}
+.need-l{
+  font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;
+  text-transform:uppercase;display:block;margin-bottom:7px;
+}
+.need-no .need-l{color:var(--muted)}
+.need-si .need-l{color:var(--ac)}
+.need p{font-size:15.5px;line-height:1.56;color:var(--body)}
+
+/* ═══ STATEMENT ═══ */
+.stmt{
+  position:relative;overflow:hidden;color:#fff;padding:38px 40px;border-radius:3px;
+  background:linear-gradient(135deg,#12151A 0%,#171331 72%,#1A1640 100%);
+}
+.stmt::before{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background-image:
+    linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);
+  background-size:30px 30px;
+  -webkit-mask-image:linear-gradient(200deg,rgba(0,0,0,.8),transparent 70%);
+  mask-image:linear-gradient(200deg,rgba(0,0,0,.8),transparent 70%);
+}
+.stmt::after{
+  content:'';position:absolute;right:-110px;bottom:-150px;width:360px;height:360px;
+  border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,rgba(24,199,188,.22),transparent 68%);
+}
+.stmt > *{position:relative;z-index:1}
+.stmt .big{
+  font-family:'Space Grotesk',sans-serif;font-size:clamp(22px,3.9vw,30px);
+  font-weight:700;letter-spacing:-.032em;line-height:1.14;color:#fff;margin-bottom:16px;
+}
+.stmt p{font-size:17px;line-height:1.62;color:rgba(255,255,255,.72);margin:0}
+.stmt strong{color:#fff;font-weight:400}
+
+/* ═══ ANTES / DESPUÉS ═══ */
+.shift{border:1px solid var(--rule);background:var(--white);border-radius:2px;overflow:hidden;margin-top:22px}
+.shift-head{display:grid;grid-template-columns:1fr 1fr;background:var(--paper2);border-bottom:1px solid var(--rule)}
+.shift-head div{
+  font-family:'JetBrains Mono',monospace;font-size:9.5px;font-weight:500;
+  letter-spacing:.14em;text-transform:uppercase;padding:12px 20px;
+}
+.shift-head .h-now{color:var(--muted)}
+.shift-head .h-aft{color:var(--ac);border-left:1px solid var(--rule)}
+.shift-row{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--rule)}
+.shift-row:last-child{border-bottom:none}
+.shift-row > div{padding:16px 20px;font-size:15.5px;line-height:1.5}
+.s-now{color:var(--muted)}
+.s-aft{
+  border-left:1px solid var(--rule);color:var(--ink);
+  font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:15px;letter-spacing:-.012em;
+}
+.m-lbl{display:none}
+
+/* ═══ CARDS ═══ */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{background:var(--white);border:1px solid var(--rule);padding:19px 21px;border-radius:2px}
+.card-l{
+  font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--ac);display:block;margin-bottom:7px;
+}
+.card h3{
+  font-family:'Space Grotesk',sans-serif;font-size:16.5px;font-weight:500;
+  letter-spacing:-.02em;color:var(--ink);line-height:1.25;margin-bottom:6px;
+}
+.card p{font-size:15px;line-height:1.56;color:var(--muted)}
+.card,.aft{transition:border-color .2s,transform .2s,box-shadow .2s}
+.card:hover,.aft:hover{
+  border-color:#BDB4EA;transform:translateY(-2px);
+  box-shadow:0 8px 22px -14px rgba(74,63,168,.55);
+}
+
+/* ═══ HERRAMIENTAS ═══ */
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:2px;overflow:hidden}
+.tool{background:var(--white);padding:20px 22px 21px;position:relative;transition:background .2s}
+.tool::before{
+  content:'';position:absolute;top:0;left:0;height:2px;width:0;
+  background:linear-gradient(90deg,var(--ac),var(--ac2));transition:width .3s ease;
+}
+.tool:hover::before{width:100%}
+.tool:hover{background:#FCFBFF}
+.tool-n{
+  font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:500;
+  letter-spacing:.1em;color:var(--ac);display:block;margin-bottom:9px;
+}
+.tool h3{
+  font-family:'Space Grotesk',sans-serif;font-size:16.5px;font-weight:500;
+  letter-spacing:-.02em;color:var(--ink);line-height:1.25;margin-bottom:3px;
+}
+.tool .attr{font-style:italic;font-size:14px;color:var(--muted2);display:block;margin-bottom:7px}
+.tool p{font-size:14.8px;line-height:1.55;color:var(--muted)}
+
+/* ═══ ENTREGABLES ═══ */
+.deliver{background:var(--paper2);border-left:3px solid var(--ac);padding:24px 26px;border-radius:0 2px 2px 0}
+.deliver ol{list-style:none;counter-reset:d}
+.deliver li{counter-increment:d;position:relative;padding-left:34px;margin-bottom:13px;font-size:16px;line-height:1.55}
+.deliver li:last-child{margin-bottom:0}
+.deliver li::before{
+  content:counter(d,decimal-leading-zero);position:absolute;left:0;top:1px;
+  font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:500;color:var(--ac);
+}
+.deliver li strong{font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:15.5px;color:var(--ink)}
+.deliver .kicker{
+  margin-top:18px;padding-top:16px;border-top:1px solid var(--rule);
+  font-size:15.5px;line-height:1.55;color:var(--body);
+}
+.deliver .kicker strong{font-family:'Space Grotesk',sans-serif;font-weight:500;color:var(--ink)}
+
+/* ═══ TEMARIO ═══ */
+.block{
+  background:var(--white);border:1px solid var(--rule);border-left:3px solid var(--ac);
+  border-radius:0 2px 2px 0;margin-bottom:20px;overflow:hidden;
+}
+.block:nth-of-type(2){border-left-color:#5A4CC6}
+.block:nth-of-type(3){border-left-color:#4F63C9}
+.block:nth-of-type(4){border-left-color:#3A8FBE}
+.block:nth-of-type(5){border-left-color:var(--ac2)}
+.block-head{
+  background:linear-gradient(100deg,var(--ac-l),rgba(24,199,188,.10) 120%);
+  padding:16px 24px 17px;border-bottom:1px solid var(--rule);
+  display:flex;align-items:baseline;justify-content:space-between;
+  flex-wrap:wrap;gap:4px 14px;position:relative;
+}
+.bh-left{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;min-width:0}
+.b-num{
+  font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:500;
+  letter-spacing:.13em;text-transform:uppercase;color:var(--ac);width:100%;
+}
+.b-title{
+  font-family:'Space Grotesk',sans-serif;font-size:19px;font-weight:500;
+  letter-spacing:-.025em;color:var(--ink);line-height:1.2;
+}
+.b-q{font-style:italic;font-size:14.5px;color:var(--muted);line-height:1.4}
+.b-hrs{
+  font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:500;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--ac);white-space:nowrap;
+}
+.item{display:grid;grid-template-columns:82px 1fr;gap:0 18px;padding:15px 24px 16px;border-bottom:1px solid var(--rule)}
+.item:last-child{border-bottom:none}
+.t-range{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted2);padding-top:4px;white-space:nowrap}
+.i-title{
+  font-family:'Space Grotesk',sans-serif;font-size:16px;font-weight:500;
+  letter-spacing:-.018em;color:var(--ink);line-height:1.3;margin-bottom:4px;
+}
+.i-desc{font-size:15px;line-height:1.56;color:var(--muted)}
+
+/* ═══ NOTA ═══ */
+.note{
+  background:var(--white);border:1px solid var(--rule);border-left:3px solid var(--muted2);
+  padding:18px 22px;border-radius:0 2px 2px 0;
+}
+.note .eye{color:var(--muted2);margin-bottom:6px}
+.note p{font-size:15.5px;line-height:1.58;color:var(--muted)}
+
+/* ═══ DESPUÉS ═══ */
+.after{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.aft{background:var(--white);border:1px solid var(--rule);border-top:3px solid var(--ac);padding:19px 20px;border-radius:0 0 2px 2px}
+.aft h3{font-family:'Space Grotesk',sans-serif;font-size:16.5px;font-weight:500;letter-spacing:-.02em;color:var(--ink);margin-bottom:6px}
+.aft p{font-size:15px;line-height:1.55;color:var(--muted)}
+
+/* ═══ CTA ═══ */
+.cta{
+  position:relative;overflow:hidden;color:#fff;border-radius:3px;padding:44px 40px 40px;
+  background:linear-gradient(145deg,#161233 0%,#1C1740 58%,#141A38 100%);
+}
+.cta::before{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background-image:
+    linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:34px 34px;
+  -webkit-mask-image:radial-gradient(130% 110% at 85% 0%,rgba(0,0,0,.9),transparent 68%);
+  mask-image:radial-gradient(130% 110% at 85% 0%,rgba(0,0,0,.9),transparent 68%);
+}
+.cta::after{
+  content:'';position:absolute;left:-120px;bottom:-180px;width:420px;height:420px;
+  border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,rgba(24,199,188,.20),transparent 68%);
+}
+.cta > *{position:relative;z-index:1}
+.cta-mark{
+  font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--ac2);margin-bottom:16px;
+}
+.cta h2{
+  color:#fff;margin-bottom:14px;font-weight:700;letter-spacing:-.036em;
+  font-size:clamp(23px,4.2vw,32px);line-height:1.1;
+}
+.cta p{color:rgba(255,255,255,.7);font-size:17px;line-height:1.6;margin-bottom:0;max-width:36em}
+.cta p + p{margin-top:14px}
+.cta .close{
+  font-family:'Space Grotesk',sans-serif;font-weight:500;color:#fff;
+  font-size:clamp(16px,2.3vw,19px);letter-spacing:-.02em;line-height:1.4;
+  margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,255,.16);
+}
+
+/* ═══ FOOTER ═══ */
+footer{border-top:1px solid var(--rule);margin-top:54px;padding:26px 0 46px}
+.foot-in{
+  display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;
+  font-family:'JetBrains Mono',monospace;font-size:10.5px;
+  letter-spacing:.07em;color:var(--muted2);text-transform:uppercase;
+}
+
+/* ═══ RESPONSIVE ═══ */
+@media(max-width:760px){
+  body{font-size:16px}
+  .wrap{padding:0 20px}
+  header{padding-top:42px}
+  .specs{grid-template-columns:1fr 1fr}
+  .spec{padding:14px 12px 18px 0}
+  .grid2,.tools,.needs,.after{grid-template-columns:1fr}
+  .item{grid-template-columns:1fr;gap:0;padding:14px 18px 15px}
+  .t-range{padding-top:0;margin-bottom:3px;font-size:10px}
+  .block-head{padding:14px 18px 15px}
+  .b-q{display:block;width:100%}
+  .b-hrs{position:absolute;top:14px;right:18px}
+  .b-title{font-size:18px}
+  .stmt{padding:28px 22px}
+  .cta{padding:32px 22px 30px}
+  .deliver{padding:20px 20px}
+  .sits li{font-size:16px;padding-left:26px}
+  .chal{padding-left:18px}
+  main{padding-top:38px}
+  section{margin-bottom:44px}
+  /* antes/después apilado */
+  .shift-head{display:none}
+  .shift-row{grid-template-columns:1fr;border-bottom:none}
+  .shift-row > div{padding:12px 18px}
+  .s-now{padding-bottom:4px!important;border-bottom:none}
+  .s-aft{border-left:none;border-bottom:1px solid var(--rule);padding-top:4px!important;padding-bottom:16px!important}
+  .shift-row:last-child .s-aft{border-bottom:none}
+  .m-lbl{
+    display:block;font-family:'JetBrains Mono',monospace;font-size:9px;
+    letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px;
+  }
+  .s-now .m-lbl{color:var(--muted2)}
+  .s-aft .m-lbl{color:var(--ac)}
+}
+@media(max-width:400px){.specs{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important}
+  .card:hover,.aft:hover{transform:none}
+}
+@media print{
+  .cta,footer{display:none}
+  header{padding-top:24px}
+  .block,.tool,.card{break-inside:avoid}
+  body{background:#fff}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="eye pale">Educación ejecutiva · 20 horas</div>
+    <h1>Liderazgo en Equipos Reales</h1>
+    <p class="tagline">Confianza, conflicto y resultados en equipos híbridos, multigeneracionales y atravesados por la IA</p>
+    <p class="sub">El cargo te da la primera reunión. Lo que pase después depende de otra cosa. Veinte horas de taller con los marcos de Lencioni y Maxwell, puestos a trabajar sobre el equipo que diriges hoy, con las tensiones que ese equipo tiene hoy.</p>
+    <div class="specs">
+      <div class="spec"><span class="spec-l">Duración</span><span class="spec-v">20 horas</span></div>
+      <div class="spec"><span class="spec-l">Estructura</span><span class="spec-v">5 bloques de 4 h</span></div>
+      <div class="spec"><span class="spec-l">Modalidad</span><span class="spec-v">Presencial o virtual</span></div>
+      <div class="spec"><span class="spec-l">Grupo</span><span class="spec-v">Máximo 25 personas</span></div>
+    </div>
+  </div>
+</header>
+<div class="hzline"></div>
+
+<main class="wrap">
+
+  <!-- ─── APERTURA ─── -->
+  <section>
+    <h2 class="hook">Te ascendieron por lo que hacías bien.<br>Ahora te evalúan por lo que hacen otros.</h2>
+    <p class="lead">Nadie te preparó para eso. Eras bueno en lo tuyo, y un día el trabajo dejó de ser lo tuyo y pasó a ser que a otros les salga bien. Es un oficio distinto, con otras herramientas, y casi siempre se aprende a los golpes y en público.</p>
+    <p>Encima el equipo que te tocó no se parece al de los libros. Hay gente que ves dos veces por semana y gente que no ves nunca. Conviven cuatro generaciones con ideas muy distintas de qué es un buen jefe. La mitad usa IA para trabajar y nadie ha dicho en voz alta qué está bien y qué no. Y alguien se está quemando sin que se note todavía.</p>
+    <p>Entonces aparecen las preguntas que no salen en ningún manual. Cómo construyes confianza con alguien que solo ves en una pantalla. Cómo le dices a una persona que su trabajo no está bien sin romperla. Qué haces cuando dos de tu equipo no se hablan. Cómo logras que el equipo se exija entre sí y no todo pase por ti. Qué respondes cuando sospechas que ese informe lo escribió un modelo.</p>
+    <p>Nada de eso se resuelve con carisma ni con más horas de trabajo. Se resuelve con marcos: formas probadas de diagnosticar qué le pasa a un equipo y conversaciones que se pueden preparar y ensayar antes de darlas.</p>
+    <p>Este programa toma los dos marcos más usados del mundo —las cinco disfunciones de Lencioni y los cinco niveles de Maxwell— y los pone a trabajar sobre tu equipo real, con sus distancias, sus generaciones y su IA adentro. Veinte horas de taller, no de conferencia.</p>
+    <p class="punch">El cargo te lo dieron. El liderazgo se gana persona por persona.</p>
+  </section>
+
+  <!-- ─── CITA ─── -->
+  <section class="quote">
+    <blockquote>«La verdadera medida del liderazgo es la influencia: nada más y nada menos.»</blockquote>
+    <cite>John C. Maxwell · Las 21 leyes irrefutables del liderazgo, 1998</cite>
+  </section>
+
+  <!-- ─── EL RETO ─── -->
+  <section>
+    <div class="chal">
+      <h2>Nadie en la empresa tiene más efecto sobre tu equipo que tú.</h2>
+      <p>No es una frase de taller: es lo que muestran los datos. La experiencia diaria de una persona en el trabajo —si confía, si se queda, si rinde, si se atreve a usar una herramienta nueva o la usa a escondidas— depende más de su jefe directo que de la cultura, el discurso corporativo o los beneficios.</p>
+      <p>Eso es una responsabilidad incómoda y también una palanca enorme. La dirección puede anunciar lo que quiera; lo que de verdad ocurre en un equipo lo define quién lo dirige todos los días. Este programa te da los instrumentos para ejercer esa palanca a conciencia, en vez de a punta de intuición y horas extra.</p>
+    </div>
+  </section>
+
+  <!-- ─── PARA QUIÉN ES ─── -->
+  <section>
+    <div class="eye">Para quién es</div>
+    <h2>Para quien responde por el trabajo de otros</h2>
+    <p class="lead">Tienes gente a cargo, o la vas a tener pronto. Puede que lleves un mes o quince años: en ambos casos hay conversaciones que sigues aplazando.</p>
+
+    <p class="sub-h">Este programa es para ti si te reconoces acá:</p>
+    <ul class="sits">
+      <li>Te ascendieron por ser muy bueno en lo técnico y todavía haces media parte del trabajo del equipo porque te sale más rápido.</li>
+      <li>Hay una conversación que llevas semanas aplazando con alguien, y sabes exactamente con quién.</li>
+      <li>Tu equipo está repartido entre oficina y casa, y la confianza no se siente igual con unos que con otros.</li>
+      <li>En tus reuniones nadie contradice nada, todos asienten, y después en los pasillos aparece lo que de verdad piensan.</li>
+      <li>No sabes qué decirle a tu equipo sobre el uso de la IA, y mientras tanto cada quien hace lo que le parece.</li>
+    </ul>
+
+    <p class="sub-h" style="margin-top:30px">Cargos típicos de quienes lo cursan</p>
+    <div class="roles">
+      <span class="role">Jefes y coordinadores de área</span>
+      <span class="role">Líderes de equipo</span>
+      <span class="role">Supervisores de operación</span>
+      <span class="role">Gerentes de primera línea</span>
+      <span class="role">Jefes de proyecto</span>
+      <span class="role">Especialistas recién ascendidos</span>
+      <span class="role">Profesionales en ruta a dirigir gente</span>
+    </div>
+
+    <div class="needs">
+      <div class="need need-no">
+        <span class="need-l">No necesitas</span>
+        <p>Formación previa en gestión humana ni años de experiencia dirigiendo. Tampoco un equipo grande: con tres personas a cargo alcanza.</p>
+      </div>
+      <div class="need need-si">
+        <span class="need-l">Sí necesitas</span>
+        <p>Un equipo real y la disposición de hablar de él con honestidad, porque el material del taller son tus propios casos y no ejemplos inventados.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── LO QUE NO ES ─── -->
+  <section>
+    <div class="stmt">
+      <div class="big">No es un curso de liderazgo inspiracional.</div>
+      <p>No sales motivado por dos semanas y luego igual que antes. Sales con <strong>el diagnóstico de tu equipo hecho, con las conversaciones difíciles ensayadas en voz alta y con los acuerdos escritos.</strong> El taller trabaja sobre las personas que diriges, con nombre y situación, no sobre casos de manual.</p>
+    </div>
+  </section>
+
+
+  <!-- ─── ANTES / DESPUÉS ─── -->
+  <section>
+    <div class="eye">La distancia que vas a recorrer</div>
+    <h2>Veinte horas separan estas dos columnas</h2>
+    <div class="shift">
+      <div class="shift-head">
+        <div class="h-now">Hoy</div>
+        <div class="h-aft">Al terminar</div>
+      </div>
+      <div class="shift-row">
+        <div class="s-now"><span class="m-lbl">Hoy</span>Lideras igual a todo el mundo y con unos funciona y con otros no.</div>
+        <div class="s-aft"><span class="m-lbl">Al terminar</span>Sabes en qué nivel estás con cada persona y qué te falta para subir al siguiente.</div>
+      </div>
+      <div class="shift-row">
+        <div class="s-now"><span class="m-lbl">Hoy</span>Aplazas la conversación difícil hasta que explota o hasta que la persona se va.</div>
+        <div class="s-aft"><span class="m-lbl">Al terminar</span>La tienes esta semana, preparada, y sales de ella con un acuerdo.</div>
+      </div>
+      <div class="shift-row">
+        <div class="s-now"><span class="m-lbl">Hoy</span>En tus reuniones todos están de acuerdo y nada mejora.</div>
+        <div class="s-aft"><span class="m-lbl">Al terminar</span>El desacuerdo aparece adentro, se resuelve adentro y la decisión se sostiene afuera.</div>
+      </div>
+      <div class="shift-row">
+        <div class="s-now"><span class="m-lbl">Hoy</span>La confianza con quien trabaja a distancia es más frágil y no sabes por qué.</div>
+        <div class="s-aft"><span class="m-lbl">Al terminar</span>Tienes prácticas concretas que la construyen sin depender del pasillo.</div>
+      </div>
+      <div class="shift-row">
+        <div class="s-now"><span class="m-lbl">Hoy</span>Cada quien usa la IA como quiere y prefieres no preguntar.</div>
+        <div class="s-aft"><span class="m-lbl">Al terminar</span>Tu equipo tiene reglas claras, escritas y acordadas entre todos.</div>
+      </div>
+      <div class="shift-row">
+        <div class="s-now"><span class="m-lbl">Hoy</span>Todo pasa por ti y te fuiste de vacaciones con el celular prendido.</div>
+        <div class="s-aft"><span class="m-lbl">Al terminar</span>El equipo se exige entre pares y las cosas avanzan sin que estés presente.</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ─── QUÉ VAS A SABER HACER ─── -->
+  <section>
+    <div class="eye">Qué vas a saber hacer</div>
+    <h2>Seis cosas que hoy no puedes hacer y en veinte horas sí</h2>
+    <div class="grid2">
+      <div class="card">
+        <h3>Diagnosticar a tu equipo</h3>
+        <p>Decir con evidencia qué le pasa: si falta confianza, si falta conflicto, si falta compromiso o si falta exigencia entre pares.</p>
+      </div>
+      <div class="card">
+        <h3>Dar la conversación que aplazas</h3>
+        <p>Preparar y sostener una conversación de bajo desempeño o de conducta sin romper la relación ni ablandar el mensaje.</p>
+      </div>
+      <div class="card">
+        <h3>Provocar el desacuerdo que falta</h3>
+        <p>Lograr que la gente diga en la reunión lo que hoy dice en el pasillo, y que eso termine en una decisión.</p>
+      </div>
+      <div class="card">
+        <h3>Construir confianza a distancia</h3>
+        <p>Aplicar prácticas concretas para que el vínculo con quien no ves no dependa de la suerte.</p>
+      </div>
+      <div class="card">
+        <h3>Poner reglas de IA en tu equipo</h3>
+        <p>Acordar qué se puede delegar a un modelo, qué no, qué se revisa y qué se declara, sin frenar a nadie.</p>
+      </div>
+      <div class="card">
+        <h3>Soltar sin perder el control</h3>
+        <p>Delegar la decisión y no solo la tarea, y lograr que el equipo se exija entre sí.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ─── HERRAMIENTAS ─── -->
+  <section>
+    <div class="eye">Herramientas y marcos de trabajo</div>
+    <h2>Nueve instrumentos para dirigir, no para inspirar</h2>
+    <p class="lead">Los firman Lencioni, Maxwell y Edmondson, y se completan con los acuerdos que exigen los equipos de hoy. Ninguno entra como resumen de libro: todos se aplican sobre tu propio equipo durante el taller y salen diligenciados.</p>
+    <div class="tools" style="margin-top:22px">
+      <div class="tool">
+        <span class="tool-n">01</span>
+        <h3>Los cinco niveles de liderazgo</h3>
+        <span class="attr">John Maxwell</span>
+        <p>Posición, permiso, producción, desarrollo de personas y cima. Se diagnostica persona por persona, no con el equipo entero, y ahí está el hallazgo.</p>
+      </div>
+      <div class="tool">
+        <span class="tool-n">02</span>
+        <h3>Las cinco disfunciones de un equipo</h3>
+        <span class="attr">Patrick Lencioni</span>
+        <p>Ausencia de confianza, miedo al conflicto, falta de compromiso, evasión de responsabilidad y desatención a los resultados. Están en ese orden porque cada una causa la siguiente.</p>
+      </div>
+      <div class="tool">
+        <span class="tool-n">03</span>
+        <h3>Seguridad psicológica</h3>
+        <span class="attr">Amy Edmondson</span>
+        <p>La creencia compartida de que se puede hablar sin castigo. No es amabilidad ni bajar el estándar: es lo que permite subirlo.</p>
+      </div>
+      <div class="tool">
+        <span class="tool-n">04</span>
+        <h3>El jugador ideal</h3>
+        <span class="attr">Patrick Lencioni</span>
+        <p>Humilde, hambriento e inteligente en lo social. Las tres virtudes que predicen si alguien va a funcionar en equipo, y qué hacer cuando falta una.</p>
+      </div>
+      <div class="tool">
+        <span class="tool-n">05</span>
+        <h3>Los cuatro tipos de reunión</h3>
+        <span class="attr">Patrick Lencioni</span>
+        <p>Diaria, táctica, estratégica y de revisión. Mezclarlas es la causa más común de que las reuniones se sientan una pérdida de tiempo.</p>
+      </div>
+      <div class="tool">
+        <span class="tool-n">06</span>
+        <h3>Conversación de conducta</h3>
+        <span class="attr">Preparación en cuatro pasos</span>
+        <p>Hecho observable, efecto concreto, pregunta genuina y acuerdo verificable. Sirve igual para corregir y para reconocer.</p>
+      </div>
+      <div class="tool">
+        <span class="tool-n">07</span>
+        <h3>Los cuatro niveles de delegación</h3>
+        <span class="attr">De la tarea a la decisión</span>
+        <p>Qué tan lejos llega la autonomía que entregas, y por qué delegar la tarea sin la decisión agota al jefe y aburre al equipo.</p>
+      </div>
+      <div class="tool">
+        <span class="tool-n">08</span>
+        <h3>Acuerdos de operación del equipo</h3>
+        <span class="attr">Incluye las reglas de IA</span>
+        <p>Qué se responde y en cuánto tiempo, qué es urgente, qué se decide sin reunión, qué se le puede delegar a un modelo y qué se declara.</p>
+      </div>
+      <div class="tool">
+        <span class="tool-n">09</span>
+        <h3>Tu manual de liderazgo</h3>
+        <span class="attr">Entregable final</span>
+        <p>Una página que tu equipo puede leer: cómo trabajas, qué esperas, cómo das retroalimentación y cómo se te puede contradecir.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── QUÉ TE LLEVAS ─── -->
+  <section>
+    <div class="eye">Qué te llevas</div>
+    <h2>Cuatro entregables sobre tu equipo, con nombre propio</h2>
+    <div class="deliver">
+      <ol>
+        <li><strong>El mapa de tu equipo:</strong> nivel de liderazgo persona por persona y estado de la confianza</li>
+        <li><strong>El diagnóstico de las cinco disfunciones</strong> con evidencia, y la primera conversación diseñada</li>
+        <li><strong>Los acuerdos de operación del equipo,</strong> incluidas las reglas de uso de IA</li>
+        <li><strong>Tu manual de liderazgo</strong> en una página y tu plan de los primeros noventa días</li>
+      </ol>
+      <p class="kicker"><strong>Todo se construye dentro del taller,</strong> incluidas las conversaciones difíciles, que se ensayan en voz alta antes de darlas en la vida real. Sales del último bloque con los cuatro documentos terminados.</p>
+    </div>
+  </section>
+
+
+  <!-- ─── TEMARIO ─── -->
+  <section id="temario">
+    <div class="eye">Temario detallado</div>
+    <h2>Cinco bloques de cuatro horas</h2>
+
+    <article class="block">
+      <div class="block-head">
+        <div class="bh-left">
+          <span class="b-num">Bloque 01</span>
+          <span class="b-title">De qué depende que te sigan</span>
+          <span class="b-q">¿Por qué con unos de tu equipo funciona y con otros no?</span>
+        </div>
+        <span class="b-hrs">4 horas</span>
+      </div>
+      <div class="item"><div class="t-range">0:00–0:45</div><div>
+        <div class="i-title">El salto de experto a jefe</div>
+        <div class="i-desc">Por qué lo que te ascendió deja de servirte el primer día. El costo de seguir haciendo el trabajo técnico y la trampa de ser el mejor del equipo en todo.</div></div></div>
+      <div class="item"><div class="t-range">0:45–1:45</div><div>
+        <div class="i-title">Los cinco niveles de liderazgo</div>
+        <div class="i-desc">Posición, permiso, producción, desarrollo y cima. Qué se gana y qué se pierde en cada uno, y por qué el nivel no es del líder sino de cada relación.</div></div></div>
+      <div class="item"><div class="t-range">1:45–2:45</div><div>
+        <div class="i-title">Taller de diagnóstico</div>
+        <div class="i-desc">Cada participante ubica a cada persona de su equipo en un nivel y escribe qué le falta para subir al siguiente. El resultado suele sorprender.</div></div></div>
+      <div class="item"><div class="t-range">2:45–3:30</div><div>
+        <div class="i-title">Autoridad, influencia y confianza</div>
+        <div class="i-desc">La gente se compra al líder antes que a la idea. Las tres fuentes de credibilidad y cómo se destruye cada una.</div></div></div>
+      <div class="item"><div class="t-range">3:30–4:00</div><div>
+        <div class="i-title">Tu punto de partida</div>
+        <div class="i-desc">Cierre: qué tipo de líder eres hoy según tu equipo y no según tú, y qué vas a trabajar las próximas dieciséis horas.</div></div></div>
+    </article>
+
+    <article class="block">
+      <div class="block-head">
+        <div class="bh-left">
+          <span class="b-num">Bloque 02</span>
+          <span class="b-title">Confianza y conflicto</span>
+          <span class="b-q">¿Por qué en tus reuniones nadie contradice nada?</span>
+        </div>
+        <span class="b-hrs">4 horas</span>
+      </div>
+      <div class="item"><div class="t-range">0:00–0:55</div><div>
+        <div class="i-title">Las cinco disfunciones</div>
+        <div class="i-desc">El modelo completo y por qué están en ese orden: sin confianza no hay conflicto sano, sin conflicto no hay compromiso, sin compromiso nadie se exige y sin exigencia no hay resultados.</div></div></div>
+      <div class="item"><div class="t-range">0:55–1:45</div><div>
+        <div class="i-title">Confianza basada en vulnerabilidad</div>
+        <div class="i-desc">La diferencia entre confiar en que alguien cumple y confiar lo suficiente para decir «me equivoqué» o «no sé hacerlo». Cómo la construye el líder y cómo la destruye sin darse cuenta.</div></div></div>
+      <div class="item"><div class="t-range">1:45–2:35</div><div>
+        <div class="i-title">Seguridad psicológica</div>
+        <div class="i-desc">Qué es y qué no es. Por qué no significa bajar la exigencia, y qué señales delatan que en tu equipo no existe aunque todos se lleven bien.</div></div></div>
+      <div class="item"><div class="t-range">2:35–3:30</div><div>
+        <div class="i-title">Taller de diagnóstico del equipo</div>
+        <div class="i-desc">Cada participante evalúa las cinco disfunciones en su equipo con evidencia concreta, no con impresiones, y encuentra cuál es la primera de la cadena.</div></div></div>
+      <div class="item"><div class="t-range">3:30–4:00</div><div>
+        <div class="i-title">Provocar el conflicto que falta</div>
+        <div class="i-desc">Técnicas para que el desacuerdo salga en la reunión y no en el pasillo: asignar la contraparte, pedir el riesgo, prohibir el acuerdo rápido.</div></div></div>
+    </article>
+
+    <article class="block">
+      <div class="block-head">
+        <div class="bh-left">
+          <span class="b-num">Bloque 03</span>
+          <span class="b-title">Equipos híbridos, multigeneracionales y con IA</span>
+          <span class="b-q">¿Cómo se dirige un equipo que no se ve, no se parece y usa herramientas que tú no controlas?</span>
+        </div>
+        <span class="b-hrs">4 horas</span>
+      </div>
+      <div class="item"><div class="t-range">0:00–0:50</div><div>
+        <div class="i-title">Qué cambió de verdad</div>
+        <div class="i-desc">Distancia, asincronía, rotación y cuatro generaciones conviviendo. Los datos del trabajo híbrido y qué implican para quien dirige.</div></div></div>
+      <div class="item"><div class="t-range">0:50–1:40</div><div>
+        <div class="i-title">Confianza sin pasillo</div>
+        <div class="i-desc">Cómo se construye el vínculo con quien ves por pantalla: cadencia de conversaciones individuales, visibilidad del trabajo y criterios explícitos. Por qué quince minutos bien usados pesan más que una hora de reunión general.</div></div></div>
+      <div class="item"><div class="t-range">1:40–2:25</div><div>
+        <div class="i-title">Cuatro generaciones en un equipo</div>
+        <div class="i-desc">Qué espera cada una de un jefe, qué de eso es real y qué es estereotipo. Cómo usar la diferencia de experiencia en los dos sentidos.</div></div></div>
+      <div class="item"><div class="t-range">2:25–3:20</div><div>
+        <div class="i-title">La IA adentro del equipo</div>
+        <div class="i-desc">El papel del jefe en que la IA sirva o estorbe. Qué pasa con la confianza cuando no sabes quién escribió qué, el riesgo de que los más jóvenes dejen de desarrollar criterio y cómo se reconoce el trabajo cuando la herramienta hizo parte.</div></div></div>
+      <div class="item"><div class="t-range">3:20–4:00</div><div>
+        <div class="i-title">Taller de acuerdos</div>
+        <div class="i-desc">Redacción de los acuerdos de operación del equipo, incluidas las reglas de uso de IA: qué se delega a un modelo, qué se revisa siempre y qué se declara.</div></div></div>
+    </article>
+
+    <article class="block">
+      <div class="block-head">
+        <div class="bh-left">
+          <span class="b-num">Bloque 04</span>
+          <span class="b-title">Las conversaciones que definen a un líder</span>
+          <span class="b-q">¿Cuál es la conversación que llevas semanas aplazando?</span>
+        </div>
+        <span class="b-hrs">4 horas</span>
+      </div>
+      <div class="item"><div class="t-range">0:00–0:45</div><div>
+        <div class="i-title">Retroalimentación que cambia conducta</div>
+        <div class="i-desc">Los cuatro pasos: hecho observable, efecto concreto, pregunta genuina y acuerdo verificable. Por qué el sándwich no funciona y qué hacer en su lugar.</div></div></div>
+      <div class="item"><div class="t-range">0:45–1:50</div><div>
+        <div class="i-title">Taller de conversaciones difíciles</div>
+        <div class="i-desc">Cada participante prepara y ensaya en voz alta una conversación real que tiene pendiente: bajo desempeño, actitud o conflicto entre dos personas del equipo.</div></div></div>
+      <div class="item"><div class="t-range">1:50–2:35</div><div>
+        <div class="i-title">Reconocer bien</div>
+        <div class="i-desc">Por qué el reconocimiento genérico no sirve y a veces resta. Qué reconocer, cuándo y delante de quién.</div></div></div>
+      <div class="item"><div class="t-range">2:35–3:20</div><div>
+        <div class="i-title">Delegar la decisión, no solo la tarea</div>
+        <div class="i-desc">Los cuatro niveles de delegación y cómo elegir el correcto para cada persona y cada asunto. El costo de delegar por debajo del nivel que la persona aguanta.</div></div></div>
+      <div class="item"><div class="t-range">3:20–4:00</div><div>
+        <div class="i-title">Reuniones que no roban tiempo</div>
+        <div class="i-desc">Los cuatro tipos de reunión y por qué mezclarlos las arruina. Diseño de la agenda real del equipo de cada participante.</div></div></div>
+    </article>
+
+    <article class="block">
+      <div class="block-head">
+        <div class="bh-left">
+          <span class="b-num">Bloque 05</span>
+          <span class="b-title">Del equipo al sistema</span>
+          <span class="b-q">¿Qué pasa en tu equipo cuando tú no estás?</span>
+        </div>
+        <span class="b-hrs">4 horas</span>
+      </div>
+      <div class="item"><div class="t-range">0:00–0:50</div><div>
+        <div class="i-title">Responsabilidad entre pares</div>
+        <div class="i-desc">Cómo lograr que el equipo se exija entre sí en vez de que todo pase por el jefe. Por qué esta es la disfunción más difícil de resolver y qué la destraba.</div></div></div>
+      <div class="item"><div class="t-range">0:50–1:40</div><div>
+        <div class="i-title">El jugador ideal</div>
+        <div class="i-desc">Humilde, hambriento e inteligente en lo social. Cómo usar las tres virtudes para contratar, para corregir y para decidir a quién desarrollar.</div></div></div>
+      <div class="item"><div class="t-range">1:40–2:30</div><div>
+        <div class="i-title">Desarrollar gente</div>
+        <div class="i-desc">El nivel cuatro de Maxwell: formar líderes y no solo seguidores. Por qué casi ningún jefe llega ahí y qué cuesta en el corto plazo.</div></div></div>
+      <div class="item"><div class="t-range">2:30–3:20</div><div>
+        <div class="i-title">Tu manual de liderazgo</div>
+        <div class="i-desc">Redacción del documento que el equipo puede leer: cómo trabajas, qué esperas, cómo das retroalimentación y cómo se te puede contradecir.</div></div></div>
+      <div class="item"><div class="t-range">3:20–4:00</div><div>
+        <div class="i-title">Plan de noventa días y cierre</div>
+        <div class="i-desc">Tres compromisos concretos con fecha y la primera conversación agendada. Defensa breve ante el grupo.</div></div></div>
+    </article>
+
+    <div class="note">
+      <div class="eye">Nota sobre la secuencia</div>
+      <p>Los cinco bloques se dictan en orden. El diagnóstico del bloque 01 y el del 02 son el insumo de todo lo demás, el 03 los ajusta a las condiciones reales del equipo, el 04 entrena las conversaciones y el 05 las convierte en sistema.</p>
+    </div>
+  </section>
+
+  <!-- ─── LO QUE CAMBIA DESPUÉS ─── -->
+  <section>
+    <div class="eye">Lo que cambia después</div>
+    <h2>La diferencia entre un equipo que cumple y uno que responde la define quien lo dirige todos los días.</h2>
+    <div class="after">
+      <div class="aft">
+        <h3>Dejas de aplazar</h3>
+        <p>Las conversaciones que hoy evitas pasan a ser parte del oficio, no una crisis.</p>
+      </div>
+      <div class="aft">
+        <h3>El equipo se sostiene solo</h3>
+        <p>Las cosas avanzan cuando no estás, porque la exigencia dejó de depender de tu presencia.</p>
+      </div>
+      <div class="aft">
+        <h3>Te quedas con la gente buena</h3>
+        <p>La gente no renuncia a las empresas: renuncia a los jefes. Esa ecuación se puede cambiar.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CIERRE ─── -->
+  <section>
+    <div class="cta">
+      <div class="cta-mark">20 h · 5 bloques · 4 entregables</div>
+      <h2>Hay una conversación que llevas semanas aplazando.<br>Sabes cuál es.</h2>
+      <p>Veinte horas, cuatro entregables construidos sobre tu equipo real y las conversaciones difíciles ensayadas antes de darlas. El cupo es de veinticinco personas porque todo se trabaja en taller.</p>
+      <p class="close">El cargo te lo dieron. El liderazgo se gana persona por persona.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <span>Liderazgo en Equipos Reales</span>
+    <span>Programa ejecutivo · 20 horas</span>
+  </div>
+</footer>
+
+</body>
+</html>
